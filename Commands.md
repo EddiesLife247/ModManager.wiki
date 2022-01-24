@@ -1,6 +1,6 @@
 [Use ?help <commandname> for details]
   
-## Fun ##
+### Fun ###
 * ?bunny      :: Gets a Random Bunny (EVERYONE)
 * ?cat        :: Gets a Random Cat (EVERYONE)
 * ?dog        :: Gets a Random Dog (EVERYONE)
@@ -12,7 +12,7 @@
 * ?urban      :: Urban Dictionary (EVERYONE)
 * ?translate  :: Google Translate (EVERYONE)
   
-## General ##
+### General ###
 *  ?joke     :: Tells a Joke!. (EVERYONE)
 *  ?mylevel  :: Tells you your permission level for the current message location. (EVERYONE)
 *  ?ping     :: System Ping! (EVERYONE)
