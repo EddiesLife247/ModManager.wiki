@@ -6,7 +6,7 @@ Welcome to the ModManager wiki!
 <br>
 # ModManager
 * ModManager Bot Version 3.0
-* Support Server: https://discord.gg/P3cyNxZ9UV
+* Support Server: https://discord.gg/HguA6J58u9
 * Official Website/Dashboard: http://modmanager.manumission247.co.uk:38455/
 * Invite The Bot: [Invite](https://discord.com/api/oauth2/authorize?client_id=714939771935522838&permissions=8&scope=applications.commands%20bot)
 
