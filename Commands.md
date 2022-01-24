@@ -1,5 +1,18 @@
 [Use ?help <commandname> for details]
-  
+
+Most Settings can be found on the Dashboard
+[Settings Dashboard](http://modmanager.manumission247.co.uk:38455/)
+
+## Support Desk ##
+* ?open <subject> :: Opens a support ticket in a category called: "Support" (EVERYONE)
+* ?supportall [open/closed/deleted] :: Lits all support tickets in the categories
+
+## Reaction Roles ##
+* ?addrr <emoji> <messageid> <channel> <role> :: Add's a Reaction Role (MANAGE ROLES PERMISSION)
+* ?reemoverr <emoji> <messageid> <channel> :: Add's a Reaction Role (MANAGE ROLES PERMISSION)
+* ?rrlist     :: Lists all Reaction Roles. (MANAGE ROLES PERMISSION)
+* ?rrmsg <channel> <message> :: Sends a Message to a channel for a reaction role message. (MANAGE ROLES PERMISSION)
+
 ### Fun ###
 * ?bunny      :: Gets a Random Bunny (EVERYONE)
 * ?cat        :: Gets a Random Cat (EVERYONE)
@@ -29,6 +42,8 @@
 
 ### Music ###
 *  ?play     :: Plays a song from YouTube/Spotify
+*  ?skip     :: Skips current Song
+*  ?stop     :: Stops the song Playing
 
 ### Moderation ###
 *  ?ban      :: Ban a user from the server (Moderator)
