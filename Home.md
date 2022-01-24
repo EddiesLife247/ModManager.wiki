@@ -12,7 +12,7 @@ Welcome to the ModManager wiki!
 
 <br><br>
 ## Commands
-You can view the current list of active commands here:[Commands Wiki Page](https://github.com/Manumission247/ModManager/wiki/Commands)
+You can view the current list of active commands here: [Commands Wiki Page](https://github.com/Manumission247/ModManager/wiki/Commands)
 <br><br>
 ## Found a Bug? 
 REPORT ANY ISSUES ON DISCORD VIA ?report <problem> to be logged here. or Submit a pull request to fix the code!
