@@ -14,18 +14,14 @@
   
 ### General ###
 *  ?joke     :: Tells a Joke!. (EVERYONE)
-*  ?mylevel  :: Tells you your permission level for the current message location. (EVERYONE)
 *  ?ping     :: System Ping! (EVERYONE)
 
 ### Help ###
 *  ?help     :: Displays all the available commands for your permission level. (EVERYONE)
   
 ### Info ###
-*  ?stats    :: Gives some useful bot statistics (EVERYONE)
-*  ?info     :: Get info about the about ModManager! (EVERYONE)
+*  ?botinfo :: Gives some useful bot statistics (EVERYONE)
 *  ?invite   :: Invite ModManager! (EVERYONE)
-
-
 
 ### Virtual Airlines ###
 * ?metar      :: Metar Information (EVERYONE)
@@ -43,8 +39,3 @@
 *  ?purge    :: Deletes messages from a channel
 *  ?set      :: View or change settings for your server. (ADMINS ONLY)
 *  ?undeafen :: Server UnDeafen a user from the server (Moderator)
-  
-### System ###
-*  ?conf     :: Modify the default configuration for all guilds. (MOD MANAGER STAFF ONLY)
-*  ?reload   :: Reloads a command that"s been modified. (MOD MANAGER STAFF ONLY)
-*  ?shutdown :: Shuts down the bot. (MOD MANAGER STAFF ONLY)
