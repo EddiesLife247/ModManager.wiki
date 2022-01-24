@@ -10,4 +10,8 @@ Welcome to the ModManager wiki!
 * Invite The Bot: https://discord.com/api/oauth2/authorize?client_id=714939771935522838&permissions=8&scope=applications.commands%20bot
 <br>
 <br>
+## Commands
+You can view the current list of active commands here:
+[https://github.com/Manumission247/ModManager/wiki/Commands](Commands Wiki Page)
+
 REPORT ANY ISSUES ON DISCORD VIA ?report <problem> to be logged here.
