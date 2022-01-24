@@ -16,3 +16,4 @@ You can view the current list of active commands here:[Commands Wiki Page](https
 <br><br>
 ## Found a Bug? 
 REPORT ANY ISSUES ON DISCORD VIA ?report <problem> to be logged here. or Submit a pull request to fix the code!
+<br><br>
