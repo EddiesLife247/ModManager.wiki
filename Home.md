@@ -1,6 +1,6 @@
 Welcome to the ModManager wiki!
 
-![Mod](https://user-images.githubusercontent.com/87551007/136203762-0a125500-6e44-46b7-a0d6-74e9eb185367.jpg)
+![Mod](https://cdn.discordapp.com/avatars/714939771935522838/b5f224a1f20a180452b1dc0d44116fa4.webp?size=256)
 <br>
 [![Discord](https://img.shields.io/discord/787871047139328000?label=discord&color=7289DA&style=flat-square)](https://discord.gg/HguA6J58u9)
 <br>
