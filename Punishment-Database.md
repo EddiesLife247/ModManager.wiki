@@ -21,3 +21,8 @@ Mod Manager Staff have the right to global ban any user for the following reason
 * Malicious links/materials. (Virus/Maleware/Adult/Mature).
 * Those that break the Discord TOS
 
+## APPEALING A GLOBAL BAN
+All members have the right to appeal via the support discord: https://discord.gg/HguA6J58u9.
+A Global Banned member will have limited access to this community while the ban is still in place for the purpose of logging a ticket/appeal only.
+
+However ModManager staff have the right to deny/approve an appeal at their discretion.
