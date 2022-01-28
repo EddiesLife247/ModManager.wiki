@@ -15,3 +15,12 @@ There are a few commands added:
 * `!discord` = Shows the discord invite link, and how many users on the discord.
 * `hello` = Welcomes the user and returns with a hello.
 * `!join` = Force joins all known channels in the database.
+
+## Configuring the Bot
+Visit the [Dashboard](http://modmanager.manumission247.co.uk:38455/) _Login > Dashboard > Twitch Bot_.
+**Reminder:** You must enable the feature for the options to become active._
+
+* Twitch Channel = You then need to add your twitch channel name, DO NOT ENTER the full url, just the channel name.
+* Invite Code = Enter the invite code to make the !discord command show your invite code and how many users on the server.
+
+More configuration options are being added.
