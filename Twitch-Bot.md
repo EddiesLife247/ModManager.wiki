@@ -1,4 +1,5 @@
-# NEW FEATURE | _This feature is under development and can be temperamental with features changing._
+# NEW FEATURE | Twitch Bot Intergration
+ **NOTE:** _This feature is under development and can be temperamental with features changing._
 
 ## Current Features
 There are currently the following features:
