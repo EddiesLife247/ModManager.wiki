@@ -11,10 +11,18 @@ There are currently the following features:
 
 ## Current Commands:
 There are a few commands added:
-* `!dice` = Rolls a number between 1 and 6.
-* `!discord` = Shows the discord invite link, and how many users on the discord.
+* `?dice` = Rolls a number between 1 and 6.
+* `?discord` = Shows the discord invite link, and how many users on the discord.
 * `hello` = Welcomes the user and returns with a hello.
-* `!join` = Force joins all known channels in the database.
+* `?join` = Force joins all known channels in the database.
+* `?ping` = Pings the Bot.
+* `?help` = Displays all commands.
+
+## Current Moderator Commands:
+* `?followonly <off/time>` = Sets follower only mode.
+* `?subonly <off/on>` = Sets Subsrciber only mode.
+* `?slow <off/time>` = Sets Slow Mode only mode.
+* `?clearchat` = Clears the current chat
 
 ## Configuring the Bot
 Visit the [Dashboard](http://modmanager.manumission247.co.uk:38455/) _Login > Dashboard > Twitch Bot_.
@@ -22,5 +30,7 @@ Visit the [Dashboard](http://modmanager.manumission247.co.uk:38455/) _Login > Da
 
 * Twitch Channel = You then need to add your twitch channel name, DO NOT ENTER the full url, just the channel name.
 * Invite Code = Enter the invite code to make the !discord command show your invite code and how many users on the server.
+
+Once you have setup the bot, go to your discord server and type: ?join
 
 More configuration options are being added.
