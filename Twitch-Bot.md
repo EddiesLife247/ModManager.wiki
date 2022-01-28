@@ -35,6 +35,6 @@ Visit the [Dashboard](http://modmanager.manumission247.co.uk:38455/) _Login > Da
 * Moderation Filter = Enables/Disables the Swear word filter on the twitch chat.
 * Twitch Lurk Message = Appends this message to the users lurk command.
 
-Once you have setup the bot, go to your discord server and type: ?join
+Once you have setup the bot, go to your [https://www.twitch.tv/modmanagerbot](The ModManagerBot Twitch Channel Chatroom) and type `?join yourchannelname`
 
 More configuration options are being added.
