@@ -9,13 +9,10 @@ Welcome to the ModManager wiki!
 * Support Server: https://discord.gg/HguA6J58u9
 * Official Website/Dashboard: http://modmanager.manumission247.co.uk:38455/
 * Invite The Bot: [Invite](https://discord.com/api/oauth2/authorize?client_id=714939771935522838&permissions=8&scope=applications.commands%20bot)
-
-<br><br>
 ## Commands
 You can view the current list of active commands here: [Commands Wiki Page](https://github.com/Manumission247/ModManager/wiki/Commands)
 ## Twitch Bot
-Mod Manager is also on Twitch - More info on the [Commands Wiki Page](https://github.com/Manumission247/ModManager/wiki/TwitchBot)
-<br><br>
+Mod Manager is also on Twitch - More info on the [Commands Wiki Page](https://github.com/Manumission247/ModManager/wiki/Twitch-Bot)
 ## Found a Bug? 
 REPORT ANY ISSUES ON DISCORD VIA ?report <problem> to be logged here. or Submit a pull request to fix the code!
 <br><br>
