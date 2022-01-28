@@ -17,6 +17,8 @@ There are a few commands added:
 * `?join` = Force joins all known channels in the database.
 * `?ping` = Pings the Bot.
 * `?help` = Displays all commands.
+* `!lurk` = Lets the person know that they are lurking: `manumission247 is now lurking!,` then any added message in the dashboard.
+* `!unlurk` = Welcome back's the user from lurking.
 
 ## Current Moderator Commands:
 * `?followonly <off/time>` = Sets follower only mode.
@@ -30,6 +32,8 @@ Visit the [Dashboard](http://modmanager.manumission247.co.uk:38455/) _Login > Da
 
 * Twitch Channel = You then need to add your twitch channel name, DO NOT ENTER the full url, just the channel name.
 * Invite Code = Enter the invite code to make the !discord command show your invite code and how many users on the server.
+* Moderation Filter = Enables/Disables the Swear word filter on the twitch chat.
+* Twitch Lurk Message = Appends this message to the users lurk command.
 
 Once you have setup the bot, go to your discord server and type: ?join
 
