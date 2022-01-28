@@ -13,6 +13,8 @@ Welcome to the ModManager wiki!
 <br><br>
 ## Commands
 You can view the current list of active commands here: [Commands Wiki Page](https://github.com/Manumission247/ModManager/wiki/Commands)
+## Twitch Bot
+Mod Manager is also on Twitch - More info on the [Commands Wiki Page](https://github.com/Manumission247/ModManager/wiki/TwitchBot)
 <br><br>
 ## Found a Bug? 
 REPORT ANY ISSUES ON DISCORD VIA ?report <problem> to be logged here. or Submit a pull request to fix the code!
